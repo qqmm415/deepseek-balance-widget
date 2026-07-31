@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="@color/deepseek_accent">
+    <path
+        android:fillColor="@color/deepseek_accent"
+        android:pathData="M11.5,1L2,6v2h19V6L11.5,1zM16.5,10.5H19v6.5h-2.5V10.5zM14.5,10.5H17v6.5h-2.5V10.5zM6.5,10.5H9v6.5H6.5V10.5zM4.5,10.5H7v6.5H4.5V10.5zM3,19h18v2H3V19z" />
+</vector>

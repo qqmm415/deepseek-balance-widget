@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeepSeek 余额</string>
+    <string name="widget_name">DeepSeek 余额</string>
+    <string name="widget_config_title">设置 API Key</string>
+    <string name="widget_description">显示 DeepSeek 账户余额</string>
+    <string name="api_key_hint">请输入您的 DeepSeek API Key</string>
+    <string name="save_button">保存</string>
+    <string name="refresh_button">刷新</string>
+    <string name="balance_label">可用余额</string>
+    <string name="total_balance_label">总余额</string>
+    <string name="last_update_label">上次更新</string>
+    <string name="loading">加载中…</string>
+    <string name="error_no_api_key">请先设置 API Key</string>
+    <string name="error_fetch">获取余额失败</string>
+    <string name="error_network">网络错误，请重试</string>
+    <string name="api_key_saved">API Key 已保存</string>
+    <string name="currency_cny">¥</string>
+</resources>
